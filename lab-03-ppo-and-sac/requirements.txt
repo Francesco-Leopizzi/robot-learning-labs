@@ -1,0 +1,4 @@
+stable_baselines3==2.7.0
+gymnasium[box2d]
+pandas
+matplotlib

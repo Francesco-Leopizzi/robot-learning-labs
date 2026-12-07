@@ -1,0 +1,5 @@
+gymnasium-robotics==1.4.2
+mujoco==3.3.7
+numpy
+matplotlib
+pygame
